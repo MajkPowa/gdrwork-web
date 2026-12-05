@@ -15,7 +15,7 @@
     const link = photos[selected];
     image.alt = link.querySelector("img").alt;
     image.src = link.href;
-    position.textContent = `Fotografie ${selected + 1} z ${photos.length}`;
+    position.textContent = `Foto ${selected + 1} von ${photos.length}`;
   }
 
   gallery.addEventListener("click", (event) => {

@@ -6,11 +6,11 @@ import shutil
 ROOT = Path(__file__).resolve().parent
 SITE = ROOT / "docs"
 PAGES = (
-    ("", "Domů", "home.html", "home.css", "GDR WORK s.r.o. – česká stavební firma. Revitalizace, rekonstrukce, pozemní stavby a vlastní řemeslné party."),
-    ("services", "Služby", "fragments/services.html", "sections.css", "Stavební služby, řemeslné profese a vlastní stavební party GDR WORK pro celé zakázky i jednotlivé etapy."),
-    ("projects", "Projekty", "fragments/projects.html", "sections.css", "Fotografie z realizací GDR WORK s.r.o."),
-    ("about-us", "O nás", "fragments/about.html", "contact-about.css", "Seznamte se se stavební společností GDR WORK s.r.o. a oblastmi, na které se zaměřuje."),
-    ("get-a-quote", "Kontakt", "fragments/contact.html", "contact-about.css", "Kontaktní údaje GDR WORK s.r.o. a poptávka stavebních prací nebo spolupráce."),
+    ("", "Startseite", "home.html", "home.css", "GDR WORK s.r.o. ist ein tschechisches Bauunternehmen für Sanierung, Hochbau und technische Isolierung. Eigene Teams übernehmen Gewerke und Bauabschnitte."),
+    ("services", "Leistungen", "fragments/services.html", "sections.css", "Bauleistungen von GDR WORK: Erdarbeiten, Rohbau, Ausbau und Rohrisolierung mit Blechummantelung für Leitungen und Industrieanlagen."),
+    ("projects", "Projekte", "fragments/projects.html", "sections.css", "Ausgeführte Projekte von GDR WORK s.r.o. in Bildern: Rohrleitungen, Dämmarbeiten und Blechummantelungen in Industrieanlagen."),
+    ("about-us", "Über uns", "fragments/about.html", "contact-about.css", "Lernen Sie das Bauunternehmen GDR WORK s.r.o. kennen: unsere Erfahrung im Hochbau, in der Sanierung und im Anlagenbau."),
+    ("get-a-quote", "Kontakt", "fragments/contact.html", "contact-about.css", "Kontaktieren Sie GDR WORK s.r.o. für ein Bauangebot oder eine Zusammenarbeit. Hier finden Sie Telefon, E-Mail und die Anschrift in Prag."),
 )
 
 

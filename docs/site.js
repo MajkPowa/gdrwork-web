@@ -4,7 +4,7 @@ const menu = document.getElementById("mobile-menu");
 toggle.hidden = false;
 function setMenu(open) {
   toggle.setAttribute("aria-expanded", String(open));
-  toggle.setAttribute("aria-label", open ? "Zavřít navigaci" : "Otevřít navigaci");
+  toggle.setAttribute("aria-label", open ? "Menü schließen" : "Menü öffnen");
   menu.hidden = !open;
 }
 toggle.addEventListener("click", () => setMenu(menu.hidden));
