@@ -1,0 +1,50 @@
+[
+  {
+    "id": "stropni-lamely",
+    "homepage": true,
+    "title": "Innenraum mit Deckenlamellen",
+    "alt": "Reihen weißer, abgehängter Deckenlamellen in einem hellen Raum mit hohen Fenstern.",
+    "width": 1600,
+    "height": 1200
+  },
+  {
+    "id": "operna-zed",
+    "homepage": true,
+    "title": "Stützwand am Bahndamm",
+    "alt": "Lange Gabionenwand entlang eines Bahndamms",
+    "width": 1024,
+    "height": 768
+  },
+  {
+    "id": "podlahove-topeni",
+    "homepage": false,
+    "title": "Verlegung einer Fußbodenheizung",
+    "alt": "Heizrohre auf Noppenplatten vor dem Einbringen des Estrichs",
+    "width": 960,
+    "height": 720
+  },
+  {
+    "id": "terasa",
+    "homepage": true,
+    "title": "Gepflasterte Terrasse",
+    "alt": "Fertig gepflasterte helle Terrasse an einem Wohnhaus",
+    "width": 1000,
+    "height": 750
+  },
+  {
+    "id": "sdk-pricka",
+    "homepage": false,
+    "title": "Trockenbauwand mit Verteiler",
+    "alt": "Trockenbauwand mit eingebautem Verteiler und sichtbaren Plattenfugen",
+    "width": 1200,
+    "height": 1600
+  },
+  {
+    "id": "vykop",
+    "homepage": false,
+    "title": "Graben entlang einer Tragkonstruktion",
+    "alt": "Offener Graben neben einer Reihe von Stahlstützen",
+    "width": 1171,
+    "height": 1033
+  }
+]
