@@ -99,7 +99,7 @@
 }
 .gdr-trades {
   padding: clamp(60px, 7vw, 110px) var(--gdr-space);
-  scroll-margin-top: 7rem;
+  scroll-margin-top: 0;
 }
 .gdr-trades h2 { max-width: 18em; }
 .gdr-trades .gdr-trades-lead { max-width: 66ch; margin-top: 20px; font-size: 1.05rem; line-height: 1.7; }
