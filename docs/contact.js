@@ -1,4 +1,10 @@
-for (const form of document.querySelectorAll("form[data-gdr-subject]")) {
+for (const form of document.querySelectorAll(".gdr-enquiry-form")) {
+  const returnUrl = form.elements.namedItem("_next");
+  if (location.protocol === "https:" || location.protocol === "http:") {
+    returnUrl.value = new URL(returnUrl.dataset.returnPath, document.baseURI).href;
+  }
+  const button = form.querySelector('button[type="submit"]');
+  window.addEventListener("pageshow", () => { button.disabled = false; });
   form.addEventListener("invalid", (event) => {
     const field = event.target;
     if (field.validity.valueMissing) {
@@ -15,18 +21,10 @@ for (const form of document.querySelectorAll("form[data-gdr-subject]")) {
     });
   }
   form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const body = [];
-    for (const [label, raw] of new FormData(form)) {
-      const value = String(raw).trim();
-      if (value) {
-        const displayed = form.elements.namedItem(label)?.type === "date"
-          ? value.split("-").reverse().join(".") : value;
-        body.push(label + ": " + displayed);
-      }
+    if (button.disabled) {
+      event.preventDefault();
+      return;
     }
-    const subject = encodeURIComponent(form.dataset.gdrSubject);
-    const message = encodeURIComponent(body.join("\r\n\r\n"));
-    window.location.href = "mailto:gdr@gdrwork.cz?subject=" + subject + "&body=" + message;
+    button.disabled = true;
   });
 }

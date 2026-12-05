@@ -10,7 +10,9 @@ Po úpravě spusťte `python build.py`. Pro místní náhled spusťte `python -m
 
 ## Kontakt
 
-Formuláře připravují zprávu v poštovní aplikaci návštěvníka. Návštěvník ji zkontroluje a odešle. Kontaktní stránka obsahuje také přímé telefonní a e-mailové odkazy.
+Oba formuláře odesílají nativní POST na FormSubmit pro `koordination@gdrwork.de`. Pro doručování je potřeba funkční cílová schránka a potvrzení aktivačního e-mailu od FormSubmit. Do ověření příjmu uvádějí oba formuláře a potvrzovací stránka telefon koordinátorky jako kontakt pro naléhavé poptávky. Po aktivaci tyto tři provozní poznámky aktualizujte.
+
+Po zpracování formuláře FormSubmit použije pole `_next` pro návrat na německou stránku `danke/`. Absolutní návratová adresa pro návštěvníky bez JavaScriptu a vlastní doména GitHub Pages v `docs/CNAME` vycházejí z `PUBLIC_DOMAIN` v `build.py`.
 
 ## Původ vzhledu
 
