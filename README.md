@@ -10,7 +10,7 @@ Po úpravě spusťte `python build.py`. Pro místní náhled spusťte `python -m
 
 ## Kontakt
 
-Oba formuláře odesílají nativní POST na FormSubmit pro `koordination@gdrwork.de`. Pro doručování je potřeba funkční cílová schránka a potvrzení aktivačního e-mailu od FormSubmit. Do ověření příjmu uvádějí oba formuláře a potvrzovací stránka telefon koordinátorky jako kontakt pro naléhavé poptávky. Po aktivaci tyto tři provozní poznámky aktualizujte.
+Oba formuláře odesílají nativní POST na FormSubmit pro `koordination@gdrwork.de`. Doručení z veřejného poptávkového formuláře do této schránky bylo ověřeno 5. prosince 2026.
 
 Po zpracování formuláře FormSubmit použije pole `_next` pro návrat na německou stránku `danke/`. Absolutní návratová adresa pro návštěvníky bez JavaScriptu a vlastní doména GitHub Pages v `docs/CNAME` vycházejí z `PUBLIC_DOMAIN` v `build.py`.
 
