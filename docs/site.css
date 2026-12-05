@@ -60,6 +60,7 @@ a { color: inherit; }
 .footer-office address { max-width: 215px; font-style: normal; }
 .footer-contact { display: grid; margin-top: 118px; }
 .footer-contact a { width: fit-content; text-decoration: none; }
+.footer-contact a + strong { margin-top: 8px; }
 .footer-contact a:hover { text-decoration: underline; }
 .footer-orders p { margin: 0 0 16px; max-width: 185px; }
 .footer-partner { display: block; margin-top: 69px; width: fit-content; }
